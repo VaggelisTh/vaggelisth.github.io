@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vaggelis Thanopoulos — CS Student, High School CS Teacher & Junior PM at Projectyou.">
+  <meta property="og:title"       content="Vaggelis Thanopoulos">
+  <meta property="og:description" content="Student · Teacher · Builder">
+  <meta property="og:image"       content="profile.png">
+  <meta property="og:url"         content="https://vthanopoulos.github.io">
+  <title>Vaggelis Thanopoulos</title>
+
+  <script>
+    const _t = localStorage.getItem('theme');
+    if (_t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════
+     NAVBAR
+══════════════════════════════════ -->
+<nav class="navbar">
+  <div class="container">
+    <a href="#hero" class="nav-logo">Vaggelis<span>.</span></a>
+
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#experience" class="nav-link" data-i18n="nav-experience">Experience</a></li>
+      <li><a href="#projects"   class="nav-link" data-i18n="nav-projects">Projects</a></li>
+      <li><a href="#education"  class="nav-link" data-i18n="nav-education">Education</a></li>
+      <li><a href="#skills"     class="nav-link" data-i18n="nav-skills">Skills</a></li>
+      <li><a href="#contact"    class="nav-link nav-cta" data-i18n="nav-contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button class="nav-icon-btn" id="themeBtn" aria-label="Toggle dark mode">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="nav-icon-btn" id="langBtn" aria-label="Switch language" style="font-size:0.72rem;font-weight:700;letter-spacing:0.5px;">ΕΛ</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════
+     HERO
+══════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-main container">
+
+    <!-- Left -->
+    <div class="hero-left">
+      <!-- Mobile-only avatar -->
+      <div class="hero-avatar-mobile">
+        <img src="profile.png" alt="Vaggelis Thanopoulos">
+      </div>
+
+      <div class="hero-tag">
+        <div class="hero-tag-dot"></div>
+        <span data-i18n="hero-tag">Athens, Greece</span>
+      </div>
+
+      <h1 class="hero-h1">
+        <span data-i18n="hero-h1-line1">CS Student.</span><br>
+        <span class="accent-word" data-i18n="hero-h1-line2">Teacher.</span><br>
+        <span data-i18n="hero-h1-line3">Builder.</span>
+      </h1>
+
+      <p class="hero-sub" data-i18n="hero-sub">
+        Two teaching jobs, a PM internship, and an e-learning platform I built for my students — all running at the same time.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-dark">
+          <i class="fas fa-rocket"></i> <span data-i18n="hero-btn1">See my work</span>
+        </a>
+        <a href="#contact" class="btn btn-outline-light">
+          <span data-i18n="hero-btn2">Get in touch</span> <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="hero-pills">
+        <div class="hero-pill">
+          <div class="hero-pill-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div>
+            <div class="hero-pill-label" data-i18n="pill1-label">Studies</div>
+            <div class="hero-pill-value" data-i18n="pill1-val">Digital Systems · UoP</div>
+          </div>
+        </div>
+        <div class="hero-pill">
+          <div class="hero-pill-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <div>
+            <div class="hero-pill-label" data-i18n="pill2-label">Teaching</div>
+            <div class="hero-pill-value" data-i18n="pill2-val">2 Tutoring Centers</div>
+          </div>
+        </div>
+        <div class="hero-pill">
+          <div class="hero-pill-icon"><i class="fas fa-diagram-project"></i></div>
+          <div>
+            <div class="hero-pill-label" data-i18n="pill3-label">Internship</div>
+            <div class="hero-pill-value" data-i18n="pill3-val">Junior PM · Projectyou</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: photo -->
+    <div class="hero-right">
+      <div class="hero-photo-wrap">
+        <img src="profile.png" class="hero-photo" alt="Vaggelis Thanopoulos">
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Stats bar -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stats-inner">
+        <div class="stat-item">
+          <div class="stat-num">3<span class="stat-accent">+</span></div>
+          <div class="stat-label" data-i18n="stat1">Years Teaching</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span class="stat-accent">2</span></div>
+          <div class="stat-label" data-i18n="stat2">Tutoring Centers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">1</div>
+          <div class="stat-label" data-i18n="stat3">Live Platform Built</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">C<span class="stat-accent">2</span></div>
+          <div class="stat-label" data-i18n="stat4">English Level</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     ABOUT
+══════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left">
+        <p class="section-pre" data-i18n="about-pre">About me</p>
+        <h2 class="section-h" data-i18n="about-h">I build things<br>I actually need.</h2>
+      </div>
+      <div class="about-right">
+        <p data-i18n="about-p1">
+          I'm a Digital Systems student at the University of Piraeus, currently working two teaching jobs and a PM internship — not out of necessity, but because I genuinely enjoy all three.
+        </p>
+        <p data-i18n="about-p2">
+          I teach AEPP to high school students preparing for Panhellenic Exams at two tutoring centers, and I support project delivery as a Junior PM at Projectyou. I also built my own e-learning platform from scratch that my students use every week.
+        </p>
+        <div class="about-roles">
+          <div class="about-role">
+            <div class="about-role-dot" style="background:#5046e5;"></div>
+            <span data-i18n="about-r1">Junior PM Intern @ Projectyou — Mar 2026</span>
+          </div>
+          <div class="about-role">
+            <div class="about-role-dot" style="background:#16a34a;"></div>
+            <span data-i18n="about-r2">CS Teacher @ 2 Tutoring Centers — Mar 2026</span>
+          </div>
+          <div class="about-role">
+            <div class="about-role-dot" style="background:#7c3aed;"></div>
+            <span data-i18n="about-r3">Private CS Tutor — Sept 2023</span>
+          </div>
+          <div class="about-role">
+            <div class="about-role-dot" style="background:#c9a84c;"></div>
+            <span data-i18n="about-r4">BSc Digital Systems, UoP — 2021</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     EXPERIENCE
+══════════════════════════════════ -->
+<section id="experience">
+  <div class="container">
+    <p class="section-pre" data-i18n="exp-pre">Work history</p>
+    <h2 class="section-h" style="margin-bottom:44px;" data-i18n="exp-h">Experience</h2>
+
+    <div class="timeline">
+
+      <div class="tl-item">
+        <div class="tl-dot dot-c1"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <span class="tl-title" data-i18n="e1-title">Junior Project Manager</span>
+            <span class="tl-date" data-i18n="e1-date">Mar 2026 – Present</span>
+          </div>
+          <div class="tl-org" data-i18n="e1-org">Projectyou · Marousi, Athens</div>
+          <ul class="tl-bullets">
+            <li data-i18n="e1-b1">Help plan and track consulting &amp; training projects alongside the PM.</li>
+            <li data-i18n="e1-b2">Handle logistics for training seminars — scheduling, materials, follow-ups.</li>
+            <li data-i18n="e1-b3">First point of contact for clients, keeping everyone informed and unblocked.</li>
+            <li data-i18n="e1-b4">Provide hands-on technical support and troubleshoot client issues.</li>
+          </ul>
+          <div class="tl-chips">
+            <span class="chip chip-accent">PMBOK 6 &amp; 7</span>
+            <span class="chip chip-accent">Agile</span>
+            <span class="chip">Stakeholder Mgmt</span>
+            <span class="chip">Client Comms</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot dot-c2"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <span class="tl-title" data-i18n="e2-title">High School CS Teacher</span>
+            <span class="tl-date" data-i18n="e2-date">Mar 2026 – Present</span>
+          </div>
+          <div class="tl-org" data-i18n="e2-org">Sygxrono Frontistirio Voulas &amp; Diakrotima · Athens</div>
+          <ul class="tl-bullets">
+            <li data-i18n="e2-b1">Teach the AEPP curriculum to B &amp; C Lyceum students preparing for Panhellenic Exams.</li>
+            <li data-i18n="e2-b2">Distribute personalised assignments via my own e-learning platform.</li>
+            <li data-i18n="e2-b3">Track each student's progress and adapt lessons to their weak spots.</li>
+          </ul>
+          <div class="tl-chips">
+            <span class="chip chip-green">AEPP</span>
+            <span class="chip">Algorithms</span>
+            <span class="chip">Panhellenic Exams</span>
+            <span class="chip">E-learning</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot dot-c3"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <span class="tl-title" data-i18n="e3-title">Private CS Tutor</span>
+            <span class="tl-date" data-i18n="e3-date">Sept 2023 – Present</span>
+          </div>
+          <div class="tl-org" data-i18n="e3-org">Self-Employed · Athens</div>
+          <ul class="tl-bullets">
+            <li data-i18n="e3-b1">One-on-one CS sessions for Lyceum students, tailored to each student's level.</li>
+            <li data-i18n="e3-b2">Built and deployed my e-learning platform to support these sessions.</li>
+          </ul>
+          <div class="tl-chips">
+            <span class="chip chip-violet">1-on-1</span>
+            <span class="chip">Personalised Learning</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot dot-c4"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <span class="tl-title" data-i18n="e4-title">Admin &amp; IT Support Assistant</span>
+            <span class="tl-date" data-i18n="e4-date">Sept 2021 – Present</span>
+          </div>
+          <div class="tl-org" data-i18n="e4-org">Protipo Frontistirio · Athens</div>
+          <ul class="tl-bullets">
+            <li data-i18n="e4-b1">Manage office operations, student records, and communications.</li>
+            <li data-i18n="e4-b2">Tier-1 IT support — diagnose and fix issues fast.</li>
+          </ul>
+          <div class="tl-chips">
+            <span class="chip chip-amber">IT Support</span>
+            <span class="chip">Administration</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     PROJECTS
+══════════════════════════════════ -->
+<section id="projects">
+  <div class="container">
+    <p class="section-pre" data-i18n="proj-pre">What I built</p>
+    <h2 class="section-h" style="margin-bottom:36px;" data-i18n="proj-h">Projects</h2>
+
+    <div class="project-card">
+
+      <div class="project-content">
+        <div class="project-live-badge">
+          <div class="project-live-dot"></div>
+          <span data-i18n="proj-live">Live in production</span>
+        </div>
+        <h3 class="project-name" data-i18n="proj-name">AEPP Notes<br>E-Learning Platform</h3>
+        <p class="project-desc" data-i18n="proj-desc">
+          Built it because my students needed a better way to access materials and submit exercises. Now running live with real students across multiple class groups.
+        </p>
+        <div class="project-stack">
+          <span>Next.js</span><span>TypeScript</span>
+          <span>Supabase</span><span>Tailwind CSS</span><span>Vercel</span>
+        </div>
+        <div class="project-btns">
+          <a href="https://aepp-notes.vercel.app" target="_blank" rel="noopener" class="project-btn pbtn-primary">
+            <i class="fas fa-external-link-alt"></i> <span data-i18n="proj-btn1">Live Site</span>
+          </a>
+          <a href="https://github.com/VaggelisTh/aepp-notes" target="_blank" rel="noopener" class="project-btn pbtn-ghost">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="project-features">
+        <div class="pf-item">
+          <div class="pf-icon pf-i1"><i class="fas fa-users-gear"></i></div>
+          <div>
+            <div class="pf-title" data-i18n="pf1-t">Role-based Access</div>
+            <div class="pf-desc" data-i18n="pf1-d">Separate views for students and instructors across different class groups.</div>
+          </div>
+        </div>
+        <div class="pf-item">
+          <div class="pf-icon pf-i2"><i class="fas fa-file-arrow-up"></i></div>
+          <div>
+            <div class="pf-title" data-i18n="pf2-t">Assignment Submission</div>
+            <div class="pf-desc" data-i18n="pf2-d">File upload with automated email notifications on submission.</div>
+          </div>
+        </div>
+        <div class="pf-item">
+          <div class="pf-icon pf-i3"><i class="fas fa-eye-slash"></i></div>
+          <div>
+            <div class="pf-title" data-i18n="pf3-t">Targeted Content</div>
+            <div class="pf-desc" data-i18n="pf3-d">Each student sees only the materials relevant to their group.</div>
+          </div>
+        </div>
+        <div class="pf-item">
+          <div class="pf-icon pf-i4"><i class="fas fa-chart-line"></i></div>
+          <div>
+            <div class="pf-title" data-i18n="pf4-t">Progress Tracking</div>
+            <div class="pf-desc" data-i18n="pf4-d">Monitor submission status and activity in real time.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     EDUCATION
+══════════════════════════════════ -->
+<section id="education">
+  <div class="container">
+    <p class="section-pre" data-i18n="edu-pre">Background</p>
+    <h2 class="section-h" style="margin-bottom:36px;" data-i18n="edu-h">Education</h2>
+
+    <div class="edu-card">
+
+      <!-- Header: icon + identity + badge -->
+      <div class="edu-header">
+        <div class="edu-icon"><i class="fas fa-university"></i></div>
+        <div class="edu-info">
+          <div class="edu-degree" data-i18n="edu-degree">BSc Digital Systems</div>
+          <div class="edu-school" data-i18n="edu-school">University of Piraeus (ΠΑΠΕΙ)</div>
+          <div class="edu-period" data-i18n="edu-period">2021 – Present · Athens</div>
+        </div>
+        <div class="edu-badge" data-i18n="edu-badge">In Progress</div>
+      </div>
+
+      <!-- Course subject chips -->
+      <div class="edu-subjects">
+        <span>Python</span><span>C</span><span>Java</span>
+        <span>Databases</span><span>Web Dev</span>
+        <span>Network Security</span><span>AI &amp; ML</span>
+        <span>Algorithms</span><span>Operating Systems</span>
+      </div>
+
+      <!-- Thesis -->
+      <div class="thesis-block">
+        <div class="thesis-pre">
+          <i class="fas fa-file-alt"></i>
+          <span data-i18n="thesis-pre">Bachelor's Thesis</span>
+        </div>
+        <div class="thesis-body">
+          <strong>PMBOK 6 vs PMBOK 7</strong> — <span data-i18n="thesis-body">Analysed the shift from process-based to value-driven project management and what it means for agile and hybrid teams in practice.</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     SKILLS
+══════════════════════════════════ -->
+<section id="skills">
+  <div class="container">
+    <p class="section-pre" data-i18n="skills-pre">Toolkit</p>
+    <h2 class="section-h" style="margin-bottom:36px;" data-i18n="skills-h">Skills</h2>
+
+    <div class="skills-flat">
+
+      <!-- Technical -->
+      <div class="skf-panel">
+        <div class="skf-panel-label" data-i18n="skf-tech">Technical</div>
+        <div class="skf-cats">
+
+          <div class="skf-cat">
+            <div class="skf-cat-head skf-c1">
+              <i class="fas fa-code"></i>
+              <span data-i18n="sk1-title">Programming</span>
+            </div>
+            <div class="sk-tags sk-tags-1">
+              <span class="sk-tag">Python</span>
+              <span class="sk-tag">JavaScript</span>
+              <span class="sk-tag">TypeScript</span>
+              <span class="sk-tag">C</span>
+            </div>
+          </div>
+
+          <div class="skf-cat">
+            <div class="skf-cat-head skf-c2">
+              <i class="fas fa-globe"></i>
+              <span data-i18n="sk2-title">Web Dev</span>
+            </div>
+            <div class="sk-tags sk-tags-2">
+              <span class="sk-tag">Next.js</span>
+              <span class="sk-tag">React</span>
+              <span class="sk-tag">Tailwind CSS</span>
+              <span class="sk-tag">Supabase</span>
+              <span class="sk-tag">HTML / CSS</span>
+            </div>
+          </div>
+
+          <div class="skf-cat">
+            <div class="skf-cat-head skf-c4">
+              <i class="fas fa-headset"></i>
+              <span data-i18n="sk4-title">IT Support</span>
+            </div>
+            <div class="sk-tags sk-tags-4">
+              <span class="sk-tag">Tier-1 Helpdesk</span>
+              <span class="sk-tag">Hardware Repair</span>
+              <span class="sk-tag">Windows / Linux</span>
+              <span class="sk-tag">Networking</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Professional -->
+      <div class="skf-panel">
+        <div class="skf-panel-label" data-i18n="skf-prof">Professional</div>
+        <div class="skf-cats">
+
+          <div class="skf-cat">
+            <div class="skf-cat-head skf-c3">
+              <i class="fas fa-diagram-project"></i>
+              <span data-i18n="sk3-title">Project Management</span>
+            </div>
+            <div class="sk-tags sk-tags-3">
+              <span class="sk-tag">PMBOK 6 &amp; 7</span>
+              <span class="sk-tag">Agile</span>
+              <span class="sk-tag">Hybrid PM</span>
+              <span class="sk-tag">Stakeholder Comms</span>
+              <span class="sk-tag">Risk Management</span>
+            </div>
+          </div>
+
+          <div class="skf-cat">
+            <div class="skf-cat-head skf-c5">
+              <i class="fas fa-chalkboard-teacher"></i>
+              <span data-i18n="sk5-title">Teaching</span>
+            </div>
+            <div class="sk-tags sk-tags-5">
+              <span class="sk-tag">AEPP Curriculum</span>
+              <span class="sk-tag">Exam Coaching</span>
+              <span class="sk-tag">E-learning</span>
+              <span class="sk-tag">Personalised Learning</span>
+            </div>
+          </div>
+
+          <div class="skf-cat">
+            <div class="skf-cat-head skf-c6">
+              <i class="fas fa-star"></i>
+              <span data-i18n="sk6-title">Soft Skills</span>
+            </div>
+            <div class="sk-tags sk-tags-6">
+              <span class="sk-tag">Time Management</span>
+              <span class="sk-tag">Communication</span>
+              <span class="sk-tag">Mentoring</span>
+              <span class="sk-tag">Adaptability</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="lang-strip">
+      <div class="lang-card">
+        <span class="lang-flag">🇬🇧</span>
+        <div>
+          <div class="lang-name">English</div>
+          <div class="lang-level" data-i18n="lang-en">C2 — Proficient</div>
+        </div>
+      </div>
+      <div class="lang-card">
+        <span class="lang-flag">🇬🇷</span>
+        <div>
+          <div class="lang-name">Ελληνικά</div>
+          <div class="lang-level" data-i18n="lang-el">Native</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     CONTACT
+══════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <p class="section-pre" style="color:rgba(255,255,255,0.4);" data-i18n="contact-pre">Get in touch</p>
+    <h2 class="section-h" style="margin-bottom:36px;color:#fff;" data-i18n="contact-h">Let's talk</h2>
+
+    <div class="contact-grid">
+
+      <div class="contact-primary">
+        <div class="cp-text">
+          <p class="cp-pre" data-i18n="cp-pre">Direct contact</p>
+          <h3 class="cp-h" data-i18n="cp-h">Drop me a message</h3>
+          <p class="cp-sub" data-i18n="cp-sub">Open to collaborations, opportunities, or just a chat about tech, PM, or education.</p>
+        </div>
+        <div class="cp-links">
+          <a href="mailto:vthanop03@gmail.com" class="cp-link">
+            <i class="fas fa-envelope"></i> vthanop03@gmail.com
+          </a>
+          <a href="tel:+306951368701" class="cp-link">
+            <i class="fas fa-phone"></i> +30 695 136 8701
+          </a>
+          <a href="https://linkedin.com/in/vaggelis-thanopoulos" target="_blank" rel="noopener" class="cp-link">
+            <i class="fab fa-linkedin"></i> linkedin.com/in/vaggelis-thanopoulos
+          </a>
+          <a href="https://github.com/VaggelisTh" target="_blank" rel="noopener" class="cp-link">
+            <i class="fab fa-github"></i> github.com/VaggelisTh
+          </a>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════
+     FOOTER
+══════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-copy" data-i18n="footer-copy">© 2026 Vaggelis Thanopoulos</span>
+      <nav class="footer-links">
+        <a href="#hero" data-i18n="f-top">Top</a>
+        <a href="#experience" data-i18n="nav-experience">Experience</a>
+        <a href="#projects" data-i18n="nav-projects">Projects</a>
+        <a href="#contact" data-i18n="nav-contact">Contact</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
